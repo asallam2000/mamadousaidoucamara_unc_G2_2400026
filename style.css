@@ -1,0 +1,189 @@
+body{
+    padding: 0;
+    margin: 0;
+    width: 100%;
+    font-family: Arial, Helvetica, sans-serif;
+}
+header{
+    position: fixed;
+    width: 100%;
+    background-color: #0062ff;
+    padding: 10px;
+    z-index: 5;
+    text-align: center; 
+    margin-top:-10px;
+}
+header h1{
+    text-transform: uppercase;
+    font-size: 2rem;
+    font-weight: 900;
+    border: solid 5px #ffffff;
+    border-radius: 32px;
+    padding: 2px 15px;
+    display: inline-block;
+    color: #fff;
+    background-color: #0062ff;
+}
+.welcom{
+    position: relative;
+    max-width: 100%;
+    /*background-color: aqua;*/
+    margin: 10px auto;
+    width: 1200px;
+    height: 530px;
+}
+.welcom img{
+    position: absolute;
+    left: 70%;
+    width: 350px;
+    border-radius: 50%;
+    background-color: aquamarine;
+    border-top-right-radius:0 ;
+    top:25%;
+}
+.welcom h2{
+    position: absolute;
+    font-size:2.7rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    top: 30%;
+    color: #333;
+    left: 5px;
+
+}
+.welcom h2 .titre{
+    font-weight: bold;
+    color: rgb(44, 255, 146);
+}
+nav{
+    position: sticky;
+    top:125px;
+    /*margin: 25px auto;*/
+    background-color: rgb(166, 166, 169);
+    margin-top: -10px;
+}
+nav ul{
+    display: flex;
+    justify-content: space-evenly;
+    list-style-type: none;
+    padding: 10px;
+     background-color: #333;
+}
+nav ul li a{
+    text-decoration: none;
+    font-size: 1.5rem;
+    color: #fff;
+    text-transform: lowercase;
+   }
+main.main-content{
+    width: 100%;
+    max-width: 1000px;
+    margin: 20px auto;
+    box-shadow: 0 1px 10px rgba(0,0,0,0.1);
+    padding: 15px ;
+}
+section h2{
+    margin-top: 3rem;
+    margin-bottom: 1rem ;
+    font-size: 1.8rem;
+    color: #0062ff;
+}
+section p{
+    font-size: 1.4rem;
+}
+.images{
+    display: flex;
+    justify-content: space-between;
+}
+.images li{
+    list-style-type: none;
+}
+.image img{
+    width: 100%;
+    border: solid 2px #f0f0f0;
+    border-radius: 1rem;
+     width: 470px;
+}
+div.services .row{
+    display: flex;
+    margin-bottom: 1rem;
+    /*border: 1px solid #444;*/
+}
+.service-title img{
+    width: 70px;   
+    margin-right: 10px;
+}
+div.service-title{
+    display: flex;
+}
+div.service-title h3{
+    font-size: 1.5rem;
+    color:#444;
+}
+form{
+    border: solid 2px #e4e4e4;
+    width: 65%;
+    padding: 10px;
+    background-color: #0062ffcb;
+    border-radius: 2rem;
+}
+form input[type='text'],input[type='email'], form textarea{
+    padding: 8px;
+    font-size: 1.2rem;
+    width: 94%;
+    border: 2px solid #ddd;
+    margin: 6px;
+}
+form input[type='submit']{
+    font-size: 1.4rem;
+    font-weight: bold;
+    text-transform: capitalize;
+    border: none;
+    background-color: #fffffff2;
+    color: #050df8;
+    padding: 10px 24px;
+    border-radius: 2rem;
+}
+.wahtsapp{
+    display: flex;
+    justify-content: center;
+    justify-items: center;
+}
+.wahtsapp img.logo{
+height: 40px;
+}
+.wahtsapp span.phone{
+    font-size: 35px;
+    font-weight: bold;
+    height: 32px;
+    justify-items: center;
+    color: #fff;
+    padding: 10px;
+}
+/*position*/
+div.form{
+    position: relative;
+}
+div.form form{
+    position: absolute;
+    top:40%;
+    left: 30%;
+}
+footer{
+    width: 100%;
+    background-color: #0062ff;
+    margin-top: 50px;
+    color: #ddd;
+    margin-top: 100px;
+    
+
+}
+footer p{
+    text-align: center;
+    font-size: 1.2rem;
+    padding: 15px 0;
+   
+}
+footer p a{
+    text-decoration: none;
+}
